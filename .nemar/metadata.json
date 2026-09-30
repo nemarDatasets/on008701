@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MET - Music-Induced Emotion EEG Dataset",
-  "description": "The MET dataset comprises 128-channel EEG recordings (downsampled to 66 channels) from 20 participants during resting-state and music-listening conditions. Each participant underwent one resting-state session and twenty music-listening sessions, each corresponding to a distinct song lasting 130 seconds. The dataset is intended to support research on music-induced emotional responses and their neural correlates, and is organized according to the BIDS specification.",
-  "methods_description": "EEG signals were originally recorded using a 128-channel EEG system at a sampling rate of 1000 Hz. After preprocessing and channel selection, 66 EEG channels are provided. Each music session included 5 seconds before onset, 120 seconds of music playback, and 5 seconds after offset.",
+  "description": "The MET dataset contains EEG recordings from 20 participants during a resting-state session and twenty music-listening sessions, each featuring a different song. Each music session lasts 130 seconds, with 5 seconds before onset, 120 seconds of playback and 5 seconds after offset. The data were recorded with a 128-channel system, then preprocessed and reduced to 66 channels, and are organized according to BIDS.",
+  "methods_description": "EEG was recorded with a 128-channel system at 1000 Hz. After preprocessing and channel selection, 66 channels were retained. Each participant completed one resting-state session and twenty music-listening sessions of 130 s each (5 s pre-onset, 120 s music, 5 s post-offset). Data are stored in BrainVision format.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -14,16 +14,22 @@
       "term": "EEG"
     },
     {
-      "term": "music-induced emotion"
+      "term": "music"
     },
     {
-      "term": "resting-state"
+      "term": "Emotion-Focused Therapy",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071441"
+    },
+    {
+      "term": "music listening"
+    },
+    {
+      "term": "resting state"
     },
     {
       "term": "BIDS"
-    },
-    {
-      "term": "affective neuroscience"
     }
   ],
   "related_identifiers": [
