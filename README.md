@@ -4,33 +4,40 @@
 
 ## Overview
 
-The MET (Music-Induced EEG Dataset) contains EEG recordings collected from 20 participants during resting-state and music-listening experiments.
+The MET (Music-Induced EEG Dataset) contains EEG recordings collected from 20 participants during music-listening experiments.
 
 Each participant completed:
-- One resting-state recording session (`ses-rest`)
-- Twenty music-listening sessions (`ses-t01` to `ses-t20`)
+- Twenty music-listening sessions are named as ses-txx. (eg. ses-t01 corresponds to song_id = t01)
+- Emotion ratings after each session through the Self-Assessment Manikin  (SAM)
 
-Each music session corresponds to a different song. The total recording duration for each song is 130 seconds, including:
+Each session corresponds to a different song. The presentation order of the songs was randomized separately for each participant.
 
+The total recording duration for each song is 130 seconds, including:
 - 5 seconds before music onset
 - 120 seconds of music playback
 - 5 seconds after music offset
+
+(To reduce the influence of possible playback and hardware synchronization delays, users may apply a conservative analysis window beginning 1 to 2 seconds after the nominal onset, such as 6 to 124 seconds.)
+
 
 EEG signals were originally recorded using a 128-channel EEG system at a sampling rate of 1000 Hz. After preprocessing and channel selection, 66 EEG channels are provided in this dataset.
 
 The dataset follows the Brain Imaging Data Structure (BIDS) specification for EEG recordings.
 
+## EEG Acquisition
+EEG data were acquired at 1000 Hz using a 128-channel HydroCel Geodesic Sensor Net, with Cz as the online acquisition reference and the EGI system common as the acquisition ground.
+
 ---
 
 ## Repository Structure
 
+- participants.tsv: subject information and emotion labels (valence & arousal level) from the questionnaire they answered.
+
+- ratings.tsv: subjective ratings and song category 
+
 Each EEG session contains the following files:
 
-*_eeg.eeg: EEG signal data in BrainVision format. (Unit: µV [microvolts])
-
-*_eeg.vhdr: BrainVision header file containing acquisition parameters.
-
-*_eeg.vmrk: Event marker file.
+*_eeg.set: EEG signal data in MATLAB format. (Unit: µV [microvolts])
 
 *_eeg.json: EEG recording metadata.
 
@@ -47,8 +54,41 @@ Each EEG session contains the following files:
 *_scans.tsv: List of files acquired during the session.
 
 ---
+### Dataset Usage
 
-## Sample Code (PTTHON):
+The dataset contains:
+
+- EEG recordings from 20 participants
+- Twenty music-listening sessions per participant
+- Subjective ratings including:
+  - Valence (1–9)
+  - Arousal (1–9)
+  - Likeability (1–5)
+  - Familiarity (1–5)
+- Song-level affective labels:
+  - HVHA (High Valence High Arousal)
+  - HVLA (High Valence Low Arousal)
+  - LVHA (Low Valence High Arousal)
+  - LVLA (Low Valence Low Arousal)
+  - N (Neutral)
+
+Users may utilize either the provided affective categories or the subjective ratings as prediction targets.
+
+### Recommended Tasks
+
+Possible benchmark tasks include:
+
+1. Emotion category classification (HVHA, HVLA, LVHA, LVLA, N)
+2. Valence prediction
+3. Arousal prediction
+4. Likeability prediction
+5. Familiarity prediction
+6. Cross-subject EEG classification
+7. Music-evoked neural pattern analysis
+
+---
+
+## Sample Code (PYTHON):
 
 ```py
 

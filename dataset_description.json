@@ -1,16 +1,18 @@
 {
-  "Name": "MET - Music-Induced Emotion EEG Dataset",
-  "BIDSVersion": "1.7.0",
-  "DatasetType": "raw",
   "Authors": [
     "Weng Lam, Cheang"
   ],
+  "BIDSVersion": "1.7.0",
   "DatasetDOI": "10.82901/nemar.on008701",
+  "DatasetType": "raw",
   "License": "CC0",
+  "Name": "MET - Music-Induced Emotion EEG Dataset",
   "SourceDatasets": [
     {
-      "DOI": "doi:10.18112/openneuro.ds008701.v1.0.2"
+      "DOI": "doi:10.18112/openneuro.ds008701.v1.0.6",
+      "URL": "https://openneuro.org/datasets/ds008701/versions/1.0.6",
+      "Version": "1.0.6"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "2.0.0"
 }

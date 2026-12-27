@@ -1,2 +1,21 @@
-﻿participant_id	age	sex	hand	weight	height
-sub-01	n/a	n/a	n/a	n/a	n/a
+participant_id	age	sex
+sub-01	23	F
+sub-02	25	F
+sub-03	25	F
+sub-04	22	F
+sub-05	25	M
+sub-06	27	M
+sub-07	22	M
+sub-08	29	M
+sub-09	25	M
+sub-10	28	M
+sub-11	24	M
+sub-12	25	F
+sub-13	25	F
+sub-14	22	M
+sub-15	25	M
+sub-16	26	F
+sub-17	25	F
+sub-18	25	M
+sub-19	21	F
+sub-20	23	F
