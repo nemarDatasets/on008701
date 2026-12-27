@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "MET - Music-Induced Emotion EEG Dataset",
-  "description": "The MET dataset contains EEG recordings from 20 participants during a resting-state session and twenty music-listening sessions, each featuring a different song. Each music session lasts 130 seconds, with 5 seconds before onset, 120 seconds of playback and 5 seconds after offset. The data were recorded with a 128-channel system, then preprocessed and reduced to 66 channels, and are organized according to BIDS.",
-  "methods_description": "EEG was recorded with a 128-channel system at 1000 Hz. After preprocessing and channel selection, 66 channels were retained. Each participant completed one resting-state session and twenty music-listening sessions of 130 s each (5 s pre-onset, 120 s music, 5 s post-offset). Data are stored in BrainVision format.",
+  "description": "The MET dataset contains EEG recordings from 20 participants listening to music across twenty sessions, each corresponding to a different song presented in randomized order. After each song, participants rated their emotional response with the Self-Assessment Manikin (valence, arousal), along with likeability and familiarity. The data support emotion classification, rating prediction, and cross-subject analysis of music-evoked neural activity.",
+  "methods_description": "EEG was acquired at 1000 Hz with a 128-channel HydroCel Geodesic Sensor Net (Cz online reference, EGI common ground). Each recording lasted 130 seconds: 5 s before music onset, 120 s of music, and 5 s after offset. After preprocessing and channel selection, 66 EEG channels are provided. Emotion ratings were collected after each song using the Self-Assessment Manikin.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -17,19 +17,19 @@
       "term": "music"
     },
     {
-      "term": "Emotion-Focused Therapy",
+      "term": "Emotions",
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000071441"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     },
     {
-      "term": "music listening"
+      "term": "music-induced emotion"
     },
     {
-      "term": "resting state"
+      "term": "valence and arousal"
     },
     {
-      "term": "BIDS"
+      "term": "affective computing"
     }
   ],
   "related_identifiers": [
@@ -54,7 +54,7 @@
       "relation_type": "References"
     },
     {
-      "identifier": "10.18112/openneuro.ds008701.v1.0.2",
+      "identifier": "10.18112/openneuro.ds008701.v1.0.6",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
     }
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "00fa3b6a1214fa1147d58ac7880dd6bf9da534a6fd85f2a15a0a6da3cc7da72f"
+  "source_hash": "d999e2dd69ba7a813df4d1849cb2b3f2fd06a2830154c9f473e0fc51f6ba56b5"
 }
